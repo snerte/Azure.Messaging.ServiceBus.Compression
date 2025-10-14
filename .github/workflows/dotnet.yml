@@ -8,9 +8,6 @@ on:
 
 jobs:
   build:
-    defaults:
-      run:
-        working-directory: Azure.Messaging.ServiceBus.Compression
     runs-on: ubuntu-latest
 
     steps:
@@ -21,7 +18,9 @@ jobs:
       uses: actions/setup-dotnet@v2
       with:
         dotnet-version: 8.0.x
-        
+         
+    - run: ls -R
+
     - name: Restore dependencies
       run: dotnet restore
       
