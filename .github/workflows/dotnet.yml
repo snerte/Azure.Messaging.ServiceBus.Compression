@@ -8,6 +8,8 @@ on:
 
 jobs:
   build:
+    env:
+      CODACY_PROJECT_TOKEN: 55457e6c5f154a7aad2f115bad5eb82d
     runs-on: ubuntu-latest
 
     steps:
@@ -18,7 +20,7 @@ jobs:
       uses: actions/setup-dotnet@v2
       with:
         dotnet-version: 8.0.x
-        
+
     - run: pwd
          
     - run: ls -R
