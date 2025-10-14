@@ -2,7 +2,7 @@ name: .NET - Build, test, and deploy
 
 on:
   push:
-    branches: [ "main", "feature/codacy-test" ]
+    branches: [ "main" ]
   pull_request:
     branches: [ "main", "feature/codacy-test" ]
 
