@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Azure.Messaging.Servicebus.Compression", "src\Azure.Messaging.Servicebus.Compression\Azure.Messaging.Servicebus.Compression.csproj", "{5C4A9A79-15E3-4E3F-9A16-E4FAEA7295AA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Azure.Messaging.Servicebus.Compression", "src\Azure.Messaging.ServiceBus.Compression\Azure.Messaging.ServiceBus.Compression.csproj", "{5C4A9A79-15E3-4E3F-9A16-E4FAEA7295AA}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{EDD84109-A057-43B7-9E84-8ABA549D0336}"
 EndProject
