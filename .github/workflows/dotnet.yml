@@ -8,7 +8,9 @@ on:
 
 jobs:
   build:
-
+    defaults:
+      run:
+        working-directory: Azure.Messaging.ServiceBus.Compression
     runs-on: ubuntu-latest
 
     steps:
