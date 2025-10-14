@@ -9,8 +9,8 @@ namespace Azure.Messaging.ServiceBus.Compression
 {
     public class CompressionAwareServiceBusReceiver : ServiceBusReceiver
     {
-        private readonly CompressionConfiguration _configuration;
-        
+        public readonly CompressionConfiguration _configuration;
+        private string _unused;
         public CompressionAwareServiceBusReceiver(string queueName, ServiceBusClient client,
             CompressionConfiguration configuration, ServiceBusReceiverOptions options) : base(client, queueName, options)
         {
