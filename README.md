@@ -12,6 +12,7 @@ The library borrows a lot from [ServiceBus.CompressionPlugin](https://github.com
 
 ### NuGet package
 
+[![Codacy Badge](https://api.codacy.com/project/badge/Grade/55457e6c5f154a7aad2f115bad5eb82d)](https://app.codacy.com/gh/snerte/Azure.Messaging.ServiceBus.Compression?utm_source=github.com&utm_medium=referral&utm_content=snerte/Azure.Messaging.ServiceBus.Compression&utm_campaign=Badge_Grade)
 [![NuGet Status](https://buildstats.info/nuget/AzureServicebus.Compression?includePreReleases=true)](https://www.nuget.org/packages/AzureServiceBus.Compression/)
 
 Available here https://www.nuget.org/packages/AzureServiceBus.Compression/
